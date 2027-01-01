@@ -7,7 +7,7 @@ class sqrt_with_bin_search{
 		
 		System.out.println("Square root of "+ n +" is: ");
 		
-	    int start = 1, end = n; float p = 0;
+	    int start = 1, end = n/2; float p = 0;
 	    boolean f = false;
 	    
 	    while(start <= end){
